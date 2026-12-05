@@ -5,6 +5,7 @@
 ## 项目概述
 
 本项目是一个基于机器学习的中药材价格分析与预测系统，整合全国药材资源，提供实时行情、专业资讯与智能价格分析服务。系统采用多模型集成预测体系，结合AI智能助手，实现价格走势分析、产地分布可视化等功能，为中药材行业用户提供决策支持，助力产业数字化升级。
+项目展示：zhangzetian.me
 <img width="1058" height="560" alt="image" src="https://github.com/user-attachments/assets/f0b88e8c-24cf-475e-a36e-a7abd0df339e" />
 
 
